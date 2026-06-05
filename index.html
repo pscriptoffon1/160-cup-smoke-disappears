@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: #0098c6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .cup {
+            position: relative;
+            width: 200px;
+            height: 150px;
+            background: #ececec;
+            border-bottom-left-radius: 100px;
+            border-bottom-right-radius: 100px;
+            border: 5px solid #ddd;
+        }
+
+        .cup::before {
+            content: "";
+            position: absolute;
+            top: -20px;
+            left: 0;
+            width: 200px;
+            height: 40px;
+            background: #fff;
+            border-radius: 50%;
+            border: 5px solid #ddd;
+            box-sizing: border-box;
+        }
+
+        .handle {
+            position: absolute;
+            right: -60px;
+            top: 20px;
+            width: 100px;
+            height: 100px;
+            border: 10px solid #ddd;
+            border-radius: 50%;
+            border-left: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            transform: rotate(45deg);
+        }
+
+        .plate {
+            position: absolute;
+            bottom: -40px;
+            left: -30px;
+            width: 260px;
+            height: 40px;
+            background: #e0e0e0;
+            border-radius: 50%;
+        }
+
+        .ball1{
+            width: 0px;
+            height: 0px;
+            background-color: rgb(193, 193, 193);
+            position: absolute;
+            left: 70px;
+            bottom: 140px;
+            border-radius: 50%;
+            
+        }
+         .ball2{
+            width: 0px;
+            height: 0px;
+            background-color: rgb(193, 193, 193);
+            position: absolute;
+            left: 70px;
+            bottom: 140px;
+            border-radius: 50%;
+            
+        }
+         .ball3{
+            width: 0px;
+            height: 0px;
+            background-color: rgb(193, 193, 193);
+            position: absolute;
+            left: 70px;
+            bottom: 140px;
+            border-radius: 50%;
+            
+        }
+         .ball4{
+            width: 0px;
+            height: 0px;
+            background-color: rgb(193, 193, 193);
+            position: absolute;
+            left: 70px;
+            bottom: 140px;
+            border-radius: 50%;
+            
+        }
+         .ball5{
+            width: 0px;
+            height: 0px;
+            background-color: rgb(255, 255, 255);
+            position: absolute;
+            left: 70px;
+            bottom: 140px;
+            border-radius: 50%;
+            
+        }
+  
+    </style>
+</head>
+
+<body>
+
+    <div class="cup">
+        <div class="ball1">
+
+        </div>
+        <div class="ball2">
+
+        </div>
+        <div class="ball3">
+
+        </div>
+        <div class="ball4">
+
+        </div>
+        <div class="ball5">
+
+        </div>
+        <div class="handle"></div>
+        <div class="plate"></div>
+    </div>
+
+</body>
+
+</html>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
